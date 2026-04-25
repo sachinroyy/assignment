@@ -3,8 +3,8 @@ import { toast } from 'react-toastify';
 
 // Create axios instance with base URL
 const API = axios.create({
-  baseURL: "https://assignmentbacend.onrender.com/api/auth",
-  // baseURL: "http://localhost:5004/api/auth",
+  // baseURL: "https://assignmentbacend.onrender.com/api/auth",
+  baseURL: "http://localhost:5004/api/auth",
 
   headers: {
     'Content-Type': 'application/json',
@@ -56,8 +56,8 @@ export const getUserInfo = () => {
 
 // Task API instance
 const TASK_API = axios.create({
-  baseURL: "https://assignmentbacend.onrender.com/api/task",
-  // baseURL: "http://localhost:5004/api/task",
+  // baseURL: "https://assignmentbacend.onrender.com/api/task",
+  baseURL: "http://localhost:5004/api/task",
   headers: { 'Content-Type': 'application/json' },
 });
 
